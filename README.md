@@ -10,3 +10,6 @@
 
 ### 2022-09-16
 - Land the null check so the reported count matches the count actually performed.
+
+### 2022-10-13
+- Refactor the file watcher so a stale cache cannot outlive its source.
