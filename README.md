@@ -13,3 +13,6 @@
 
 ### 2022-10-13
 - Refactor the file watcher so a stale cache cannot outlive its source.
+
+### 2022-11-04
+- Land the pagination cursor so the two paths can no longer disagree.
