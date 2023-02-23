@@ -16,3 +16,6 @@
 
 ### 2022-11-04
 - Land the pagination cursor so the two paths can no longer disagree.
+
+### 2023-02-23
+- Refactor the environment variable so the same input no longer produces two different results.
