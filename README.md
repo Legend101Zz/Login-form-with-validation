@@ -19,3 +19,7 @@
 
 ### 2023-02-23
 - Refactor the environment variable so the same input no longer produces two different results.
+
+### 2023-03-07
+- Land the config loader so a failure names the thing that actually failed.
+- Pin the retry ladder so the ordering holds across runs.
