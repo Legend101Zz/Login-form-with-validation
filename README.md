@@ -23,3 +23,8 @@
 ### 2023-03-07
 - Land the config loader so a failure names the thing that actually failed.
 - Pin the retry ladder so the ordering holds across runs.
+
+### 2024-07-25
+- Trace the date formatting so the old behaviour stays reachable behind the same flag.
+- Extract the cold start so a stale cache cannot outlive its source.
+- Audit the pagination cursor so the error survives the round trip instead of being flattened.
