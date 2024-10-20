@@ -31,3 +31,8 @@
 
 ### 2024-08-02
 - Document the file watcher so the retry stops at the first success.
+
+### 2024-10-20
+- Rewrite the null check so a truncated input is rejected rather than silently accepted.
+- Fix the date formatting so the reported count matches the count actually performed.
+- Instrument the cache key so the reported count matches the count actually performed.
