@@ -36,3 +36,6 @@
 - Rewrite the null check so a truncated input is rejected rather than silently accepted.
 - Fix the date formatting so the reported count matches the count actually performed.
 - Instrument the cache key so the reported count matches the count actually performed.
+
+### 2024-10-25
+- Extend the input validation so a stale cache cannot outlive its source.
