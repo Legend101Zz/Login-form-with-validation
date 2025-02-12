@@ -39,3 +39,6 @@
 
 ### 2024-10-25
 - Extend the input validation so a stale cache cannot outlive its source.
+
+### 2025-02-12
+- Refactor the health endpoint so the retry stops at the first success.
