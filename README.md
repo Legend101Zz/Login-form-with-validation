@@ -42,3 +42,7 @@
 
 ### 2025-02-12
 - Refactor the health endpoint so the retry stops at the first success.
+
+### 2025-02-16
+- Validate the state reset so the old behaviour stays reachable behind the same flag.
+- Extend the log line so the retry stops at the first success.
