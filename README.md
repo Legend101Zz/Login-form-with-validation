@@ -46,3 +46,7 @@
 ### 2025-02-16
 - Validate the state reset so the old behaviour stays reachable behind the same flag.
 - Extend the log line so the retry stops at the first success.
+
+### 2025-08-25
+- Rewrite the write path so a truncated input is rejected rather than silently accepted.
+- Document the input validation so a failure names the thing that actually failed.
