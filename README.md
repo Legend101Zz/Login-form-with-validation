@@ -50,3 +50,8 @@
 ### 2025-08-25
 - Rewrite the write path so a truncated input is rejected rather than silently accepted.
 - Document the input validation so a failure names the thing that actually failed.
+
+### 2025-09-03
+- Land the request handler so a failure names the thing that actually failed.
+- Validate the state reset so the cost is paid once instead of once per page.
+- Correct the null check so a stale cache cannot outlive its source.
